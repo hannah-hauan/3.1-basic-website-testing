@@ -127,6 +127,26 @@ h3{
   overflow: hidden;
 }
 
+/* ADDED */
+
+footer p {
+  font-size: 0.9rem;
+  margin: 0.5rem auto;
+  grid-column: 1 / -1;
+  color: #fff;
+  font-family: var(--body-font);
+  text-align: center;
+}
+
+#homeMain {
+  margin: 2rem;
+}
+
+h3 {
+ opacity: 0;
+}
+/* ADDED */
+
 nav ul{
   width: 100%;
   display: grid;
@@ -147,7 +167,7 @@ nav a{
 }
 
 .active{
-  text-decoration: underline var(--light-green);
+  text-decoration: underline var(--white);
   text-decoration-thickness: 3px;
 }
 
@@ -186,10 +206,6 @@ footer h2, footer a, footer span{
   display: block;
 }
 
-footer a{
-  padding: 1rem 0;
-}
-
 address a:first-of-type{
   margin-top: 1rem;
 }
@@ -198,6 +214,7 @@ footer address{
   font-family: var(--body-font);
   color: var(--white);
   margin-top: 1rem;
+  padding: 0;
 }
 
 #socialMedia{
@@ -219,12 +236,15 @@ footer address{
   padding: 0.25rem;
 }
 
+
 /* ------------------------MOBILE STYLES--------------------- */
 
 header img{
   width: 90px;
   margin: 0 auto;
+
 }
+
 
 #hero{
   width: 100%;
@@ -254,6 +274,23 @@ header img{
 .desktop{
   display: none;
 }
+
+/* ADDED */
+  #homeMain {
+    margin: 2rem 0;
+  }
+
+  footer h2{
+    text-align: left;
+    margin: 0;
+  }
+
+  #socialMedia h2{
+    text-align: center;
+    margin: 0;
+  }
+/* ADDED */
+
 
 /* -----------------------HOVER STYLES--------------------- */
 @media (hover:hover){
@@ -322,6 +359,11 @@ header img{
   #contactUs p{
     grid-row: 2/3;
   }
+
+  #socialMedia h2{
+    text-align: center;
+    margin: 0;
+  }
 }
 
 /* -----------------------MED SCREEN STYLES-------------------- */
@@ -334,6 +376,19 @@ header img{
     max-width: 700px;
     margin: 0 auto;
   }
+
+  #homeMain {
+    margin: 2rem;
+  }
+
+
+  /* ADDED */
+  #homeMain img {
+  box-shadow: 4px 4px 4px #00000025;
+}
+  /* ADDED */
+
+
 }
 
 /* -----------------------LARGE SCREEN STYLES-------------------- */
@@ -360,7 +415,7 @@ header img{
 
   .desktop{
       display: block;
-      padding: 0.5rem;
+      padding: 0rem;
       margin-top: 0.25rem;
   }
 
@@ -369,6 +424,11 @@ header img{
   }
 
   address a{
-      padding: 0.5rem;
+      padding: .5rem 0;;
   }
+
+  #homeMain {
+    margin: 2rem;
+  }
+
 }
